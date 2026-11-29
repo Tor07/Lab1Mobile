@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:padding="@dimen/tablet_padding">
+
+        <LinearLayout
+            android:layout_width="480dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:elevation="@dimen/card_elevation"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="@dimen/tablet_card_padding">
+
+            <TextView
+                android:layout_width="@dimen/avatar_size"
+                android:layout_height="@dimen/avatar_size"
+                android:background="@drawable/bg_avatar"
+                android:contentDescription="@string/avatar_description"
+                android:gravity="center"
+                android:text="@string/avatar_initials"
+                android:textColor="@color/accent"
+                android:textSize="@dimen/avatar_text_size"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/large_spacing"
+                android:gravity="center"
+                android:text="@string/person_name"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/name_text_size"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/small_spacing"
+                android:gravity="center"
+                android:text="@string/student_status"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/body_text_size" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="@dimen/large_spacing"
+                android:layout_marginBottom="@dimen/large_spacing"
+                android:background="@color/divider" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/group_label"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/label_text_size" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/student_group"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/body_text_size"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/large_spacing"
+                android:gravity="center"
+                android:text="@string/email_label"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/label_text_size" />
+
+            <TextView
+                android:id="@+id/emailText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/email_description"
+                android:gravity="center"
+                android:padding="@dimen/small_spacing"
+                android:text="@string/email_address"
+                android:textColor="@color/accent"
+                android:textSize="@dimen/body_text_size"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/contactButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/large_spacing"
+                android:text="@string/contact_button"
+                android:textAllCaps="false" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
